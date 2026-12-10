@@ -1,0 +1,9 @@
+telethon
+httpx
+aiohttp
+qrcode[pil]
+pillow
+gTTS
+deep-translator
+yt-dlp
+tzdata
