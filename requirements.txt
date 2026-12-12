@@ -1,9 +1,3 @@
-telethon
-httpx
-aiohttp
-qrcode[pil]
-pillow
-gTTS
-deep-translator
-yt-dlp
-tzdata
+aiogram>=3.4,<4.0
+telethon>=1.36.0
+python-dotenv>=1.0.0
